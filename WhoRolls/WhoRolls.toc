@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: WhoRolls
+## Notes: Shows group loot choices and roll results.
+## Notes-ptBR: Mostra as escolhas e os resultados das rolagens de saque do grupo.
+## Author: WhoRolls
+## Version: 0.1.0
+## SavedVariables: WhoRollsDB
+
+WhoRolls.lua
